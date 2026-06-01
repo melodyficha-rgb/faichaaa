@@ -1,0 +1,237 @@
+/* ==========================================================================
+   RESET & GLOBAL BASE STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: #f3aada; /* Latar pink manis */
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #000000;
+}
+
+/* ==========================================================================
+   NAVBAR NAVIGATION (TETAP DI ATAS)
+   ========================================================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 60px;
+    background-color: transparent;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* Efek penanda halaman mana yang sedang aktif dibuka */
+.nav-links a.active {
+    border-bottom: 3px solid #000000;
+    padding-bottom: 4px;
+}
+
+/* ==========================================================================
+   STRUKTUR HALAMAN UTAMA
+   ========================================================================== */
+.page-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 80px 40px 80px;
+    background-image: url('bg-pattern.png');
+    background-size: 280px;
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* ==========================================================================
+   HALAMAN 1: HOME LAYOUT
+   ========================================================================== */
+.home-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.image-area {
+    flex-shrink: 0;
+}
+
+.profile-img-home {
+    width: 260px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 120px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+
+.text-area h1 {
+    font-size: 52px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.text-area .name-text {
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.text-area .desc-text {
+    font-size: 20px;
+}
+
+.dino-decor {
+    position: absolute;
+    right: 0;
+    bottom: -20px;
+    width: 160px;
+    height: auto;
+}
+
+/* ==========================================================================
+   HALAMAN 2: ABOUT LAYOUT
+   ========================================================================== */
+.about-layout {
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-text-area {
+    max-width: 65%;
+}
+
+.about-text-area h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.about-text-area p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.about-text-area .quote {
+    margin-top: 25px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.profile-img-about {
+    width: 240px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 40% 60% 60% 40% / 50% 50% 50% 50%;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ==========================================================================
+   HALAMAN 3: SERTIFIKAT LAYOUT (GRID 3 KOLOM)
+   ========================================================================== */
+.sertifikat-layout {
+    justify-content: center;
+}
+
+.sertifikat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.cert-card {
+    background-color: #fff;
+    padding: 6px;
+    border-radius: 8px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.cert-card:hover {
+    transform: scale(1.03);
+}
+
+.cert-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+/* ==========================================================================
+   HALAMAN 4: CONTACT LAYOUT
+   ========================================================================== */
+.contact-layout {
+    justify-content: center;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.contact-link-row {
+    display: flex;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+    font-size: 22px;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.contact-link-row:not(.no-click):hover {
+    transform: translateX(10px);
+    background-color: #fff0fa;
+}
+
+.contact-label {
+    width: 160px;
+    color: #e1306c;
+}
+
+.contact-val {
+    color: #000;
+}
